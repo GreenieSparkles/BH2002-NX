@@ -114,7 +114,7 @@ Bản port gốc C++20 / OpenGL ES 2.0 / libnx của tựa game **Beach Head 200
    ```
    *(Giữ nguyên 2 file font UI `sdmc:/switch/BH2002-NX/data/loc/font.tga` và `glyphs.csv` có sẵn trong file zip.)*
 4. Mở `BH2002-NX.nro` qua Homebrew Menu (khuyên dùng chế độ Title Override / full RAM), **hoặc** cài file `BeachHead2002-NX-EN.nsp` (Title ID `0100424832303000`) qua DBI/Tinfoil/Awoo để mở thẳng từ Home Menu.
-5. 
+5. Vào game rồi vào setting sau đó phần language chuyển sang Tiếng Việt
 <img width="1280" height="720" alt="2026122414240400" src="https://github.com/user-attachments/assets/7b196bb4-a33c-47d5-94f3-65c45bb22f7f" />
 
 ### Tự biên dịch từ mã nguồn

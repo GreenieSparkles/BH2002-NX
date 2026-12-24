@@ -3,16 +3,16 @@
 **[English](#english) | [Tiếng Việt](#tiếng-việt)**
 
 ---
-
 <a id="english"></a>
 ## English
+<img width="1280" height="720" alt="2026122412491500" src="https://github.com/user-attachments/assets/62d4a5ee-7508-44a1-a560-d5cc74912be2" />
 
 Native C++20 / OpenGL ES 2.0 / libnx port of **Beach Head 2002** for the Nintendo Switch, by **Bonano**.
 
 > **Important:** This repository contains **source code only** and includes **no copyrighted game assets** from *Beach Head 2002*. You must legally own the PC/Steam version of *Beach Head 2002* and supply your own game data files.
 
 ### Features
-
+<img width="1280" height="720" alt="2026122414231800" src="https://github.com/user-attachments/assets/321a7dab-f496-4d4c-bb20-421677159340" />
 - **Native 60 FPS OpenGL ES 2.0 Renderer** with **4x hardware MSAA**, trilinear mipmaps, RGB color-bleed sprite anti-aliasing, and `GL_CLAMP_TO_EDGE` sky/terrain seam removal.
 - **Full 99-Level Campaign** + Level Select menu + 3D Arsenal model viewer.
 - **16:9 Fullscreen & 4:3 Classic** aspect ratio modes (toggle anytime with `-` or in Settings).
@@ -21,7 +21,7 @@ Native C++20 / OpenGL ES 2.0 / libnx port of **Beach Head 2002** for the Nintend
 - **Full Original Audio**: All 30 WAV combat SFX, menu UI sound bank (`sonidos.dat`), and XM tracker menu music (`Menu.xm`).
 - **In-Game Settings & Pause Menu** (`+`) with persistent `BH2002.ini` configuration and save support (`sdmc:/switch/BH2002-NX/saves/`).
 - **Both `.nro` (Homebrew Menu) and `.nsp` (Home Menu)** supported, reading game data from `sdmc:/switch/BH2002-NX/data/` (with optional RomFS fallback).
-
+<img width="1280" height="720" alt="2026122414225100" src="https://github.com/user-attachments/assets/6a5f7ca4-417a-485f-8c30-5e60264d3512" />
 ### Controls
 
 | Action | Button / Input |
@@ -33,7 +33,7 @@ Native C++20 / OpenGL ES 2.0 / libnx port of **Beach Head 2002** for the Nintend
 | Zoom / Night Vision | `A` / `B` |
 | Toggle 16:9 / 4:3 | `-` (Minus) |
 | Pause & In-Game Settings | `+` (Plus) |
-
+<img width="1280" height="720" alt="2026122414225400" src="https://github.com/user-attachments/assets/b3f34e9f-a29f-44bb-be60-bdd7586668ef" />
 ### Installation (Prebuilt Release)
 
 1. Download `BH2002-NX-v1.0-EN-GitHubRelease.zip` from the Releases page.

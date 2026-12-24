@@ -72,12 +72,14 @@ python build_nsp.py --keys /path/to/prod.keys --icon /path/to/icon.jpg --data /p
 
 <a id="tiếng-việt"></a>
 ## Tiếng Việt
+<img width="1280" height="720" alt="2026122414240300" src="https://github.com/user-attachments/assets/de632963-2389-474a-ab5f-39b84e6c9e91" />
 
 Bản port gốc C++20 / OpenGL ES 2.0 / libnx của tựa game **Beach Head 2002** cho Nintendo Switch, thực hiện bởi **Bonano**.
 
 > **Lưu ý quan trọng:** Kho mã nguồn này **chỉ chứa mã nguồn** và **không kèm bất kỳ tệp tài nguyên bản quyền nào** của *Beach Head 2002*. Bạn cần sở hữu bản PC/Steam của *Beach Head 2002* và tự chép thư mục dữ liệu game vào thẻ nhớ Switch.
 
 ### Tính năng nổi bật
+<img width="1280" height="720" alt="2026122414243700" src="https://github.com/user-attachments/assets/d1e57542-ccd5-474e-8bc3-d1a1b2c30207" />
 
 - **Đồ họa OpenGL ES 2.0 60 FPS** tích hợp **khử răng cưa phần cứng 4x MSAA**, trilinear mipmaps, làm mượt viền sprite bằng RGB color-bleed và loại bỏ đường ghép bầu trời/địa hình (`GL_CLAMP_TO_EDGE`).
 - **Đầy đủ 99 màn chơi**, menu **Chọn màn (Level Select)** và chế độ xem **Khí tài 3D (3D Arsenal)**.
@@ -87,6 +89,7 @@ Bản port gốc C++20 / OpenGL ES 2.0 / libnx của tựa game **Beach Head 200
 - **Đầy đủ âm thanh gốc**: 30 hiệu ứng chiến đấu WAV, âm thanh menu (`sonidos.dat`) và nhạc nền menu XM (`Menu.xm`).
 - **Menu Tạm dừng & Cài đặt ngay trong game** (`+`), tự lưu cấu hình `BH2002.ini` và file save tại `sdmc:/switch/BH2002-NX/saves/`.
 - **Hỗ trợ cả `.nro` (Homebrew Menu) và `.nsp` (Home Menu)**, tự đọc dữ liệu game từ `sdmc:/switch/BH2002-NX/data/` (hoặc từ RomFS nếu đóng gói kèm).
+<img width="1280" height="720" alt="2026122414240100" src="https://github.com/user-attachments/assets/63205974-b1af-462f-b750-b89ecbc7aa15" />
 
 ### Điều khiển
 
@@ -111,6 +114,8 @@ Bản port gốc C++20 / OpenGL ES 2.0 / libnx của tựa game **Beach Head 200
    ```
    *(Giữ nguyên 2 file font UI `sdmc:/switch/BH2002-NX/data/loc/font.tga` và `glyphs.csv` có sẵn trong file zip.)*
 4. Mở `BH2002-NX.nro` qua Homebrew Menu (khuyên dùng chế độ Title Override / full RAM), **hoặc** cài file `BeachHead2002-NX-EN.nsp` (Title ID `0100424832303000`) qua DBI/Tinfoil/Awoo để mở thẳng từ Home Menu.
+5. 
+<img width="1280" height="720" alt="2026122414240400" src="https://github.com/user-attachments/assets/7b196bb4-a33c-47d5-94f3-65c45bb22f7f" />
 
 ### Tự biên dịch từ mã nguồn
 

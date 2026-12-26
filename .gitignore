@@ -1,0 +1,15 @@
+﻿build/
+release/
+*.nro
+*.nsp
+*.xci
+*.nca
+*.tik
+__pycache__/
+*.pyc
+*.log
+
+!release/
+!release/*.nro
+!release/*.nsp
+

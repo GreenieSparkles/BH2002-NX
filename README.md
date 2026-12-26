@@ -5,6 +5,14 @@
 > 本仓库是 **[Bonanno1234/BH2002-NX](https://github.com/Bonanno1234/BH2002-NX)** 的**中文汉化 fork**，分支 `cn-localization`。  
 > 上游原项目作者：**Bonanno1234（Bonano）**；中文汉化 / 整合：**一个没有人看的UP主**（B站 UID 122607497）。
 
+## Release 附件（汉化文件）—— 不含完整游戏文件
+
+Release 只附上**汉化改动过的游戏文件**（贴图 / 字库 / 文本），**不包含任何完整游戏数据**（不含关卡、音频、模型、原版贴图，也不含 NRO / NSP）。
+
+- 附件：`BH2002-NX-CN-localized-game-files.zip`
+- 用法：自备原版《抢滩登陆2002》PC 游戏数据，按附件里的相对路径覆盖到 `switch\BH2002-NX\data\`（例如 `data\loc\font.tga`、`data\loc\glyphs.csv`、`data\Fichas\TEXMENU\...`、`data\BH2Game\CrosshairAlpha64x64.t24`），即可得到与中文整合包相同的汉化效果。
+- 52 个文件的完整清单（大小 / SHA-256）：[LOCALIZED_GAME_FILES.md](LOCALIZED_GAME_FILES.md)
+
 ---
 
 **项目：BH2002-NX 中文整合包**  
@@ -102,14 +110,7 @@
 - 文件：`switch\BH2002-NX\data\BH2Game\CrosshairAlpha64x64.t24`；
 - “准星”设置仍可开关整个准星。
 
-### 六、3D 军火库与载具
-
-- 3D 军火库模型依赖 `switch\BH2002-NX\data\vehicles\`；
-- 本包已补上 18 个模型/贴图文件；
-- 载具名称已汉化；
-- 如果打开 3D 军火库没有模型，请检查 `data\vehicles` 是否完整。
-
-### 七、打包与文档
+### 六、打包与文档
 
 - 包根目录加入 NSP 前端启动器和三份说明文档；
 - 旧的 `汉化说明.txt` 已移除（不再保留 txt 说明）；
@@ -129,7 +130,6 @@
 | 5 | **部分素材来源** | 部分贴图与汉化文本基于北京恒星互动数码科技发展有限公司当年发行的《抢滩登陆2002》中文版；其余由整合者完成 |
 | 6 | **打包者只有 Switch Lite** | 未测试底座模式、其他手柄、HD 震动等环境 |
 | 7 | **原项目功能未逐项长测** | 体感瞄准、敌方雷达、16:9/4:3 等保留；未逐项做长期稳定性测试 |
-| 8 | **3D 军火库依赖 vehicles** | `data\vehicles` 缺失会导致模型为空；请完整复制 |
 | 9 | **只拷 NRO 会缺字/缺数据** | 必须复制整个 `switch` 文件夹，尤其 `data\loc` |
 | 10 | **NSP 旧图标/旧名字可能被桌面缓存** | 安装新 NSP 后建议重启主机或重新安装后再看 |
 | 11 | **无配置生成器** | 本包没有配置生成器；设置全部在游戏内完成，配置写入 `BH2002.ini` |

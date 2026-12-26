@@ -3,7 +3,8 @@
 # BH2002-NX 中文汉化版（Nintendo Switch）
 
 > 本仓库是 **[Bonanno1234/BH2002-NX](https://github.com/Bonanno1234/BH2002-NX)** 的**中文汉化 fork**，分支 `cn-localization`。  
-> 上游原项目作者：**Bonanno1234（Bonano）**；中文汉化 / 整合：**一个没有人看的UP主**（B站 UID 122607497）。
+> 上游原项目作者：**Bonanno1234（Bonano）**。  
+> 中文汉化 / 整合：**一个没有人看的UP主**（就是本仓库作者 **GreenieSparkles**，B站 UID 122607497）。
 
 ## Release 附件（NRO / NSP + 汉化文件）
 

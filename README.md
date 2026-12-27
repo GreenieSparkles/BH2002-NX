@@ -13,7 +13,11 @@ Release 包含**中文版 NRO / NSP** 和**汉化改动过的游戏文件**（�
 - `BH2002-NX.nro` — 中文版 NRO（hbmenu 运行版）
 - `BH2002-NX-CN.nsp` — 中文版前端启动器 NSP
 - `BH2002-NX-CN-localized-game-files.zip` — 汉化改动过的游戏文件（贴图 / 字库 / 文本，52 个文件）
-- 用法：自备原版《抢滩登陆2002》PC 游戏数据（`switch\BH2002-NX\data\`），把 zip 里的文件按相对路径覆盖进去，再放上 NRO（或用 NSP 启动），即可得到与中文整合包相同的汉化效果。
+- 用法：
+  1. 自备原版《抢滩登陆2002》（Beach Head 2002）PC 游戏数据。
+  2. 按原项目 [Bonanno1234/BH2002-NX](https://github.com/Bonanno1234/BH2002-NX) 的说明构建 Switch 移植版（或使用已有的 Switch 移植版包）。
+  3. 把 `BH2002-NX-CN-localized-game-files.zip` 里的文件按相对路径覆盖到移植版的数据目录（`switch\BH2002-NX\data\`）。
+  4. 用本 Release 的 `BH2002-NX.nro`（或 `BH2002-NX-CN.nsp`）启动，即可得到与中文整合包相同的汉化效果。
 - 52 个文件的完整清单（大小 / SHA-256）：[LOCALIZED_GAME_FILES.md](LOCALIZED_GAME_FILES.md)
 
 ---
